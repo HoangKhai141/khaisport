@@ -253,6 +253,18 @@ var wc_cart_params = {"ajax_url":"/liningstore/wp-admin/admin-ajax.php","wc_ajax
     margin: 0 !important;
 }
 
+.menu-item-has-children > a::after,
+.dropdown-toggle::after {
+    content: "" !important;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    margin-left: 6px;
+    vertical-align: middle;
+    border-top: 5px solid currentColor;
+    border-right: 4px solid transparent;
+    border-left: 4px solid transparent;
+}
 </style>
 </head>
 
@@ -1409,5 +1421,5 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
 
-Served from: localhost @ 2026-12-13 15:37:28 by W3 Total Cache
+Served from: localhost @ 2026-12-13 16:27:02 by W3 Total Cache
 -->
